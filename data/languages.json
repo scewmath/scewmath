@@ -3,7 +3,7 @@
   "languages": [
     {
       "name": "TypeScript",
-      "pct": 38.68,
+      "pct": 38.64,
       "color": "#3178c6"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "name": "CSS",
-      "pct": 2.23,
+      "pct": 2.27,
       "color": "#663399"
     }
   ]
